@@ -17,6 +17,7 @@ revised_analyses/
 ├── README.md
 ├── DATA_SOURCES.md
 ├── METHODS.md
+├── inputs/
 ├── plans/Nordez_Gait2392_protocol.md
 ├── scripts/
 └── outputs/{nonan,gaitex,nordez}/
@@ -30,6 +31,10 @@ root with:
 base64 --decode revised_analyses/reproducibility_bundle.zip.base64 > revised_analyses/reproducibility_bundle.zip
 unzip -o revised_analyses/reproducibility_bundle.zip -d revised_analyses
 ```
+
+The compact archive omits only `outputs/nordez/coverage_by_sample.csv`, a
+large per-sample angular-coverage table; the participant and hull-level
+coverage summaries are included.
 
 ## Software
 

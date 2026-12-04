@@ -1,0 +1,24 @@
+{
+  "gaitex": {
+    "fixed_window_rows": 540,
+    "cycle_rows": 14570,
+    "cycle_segment_rows": 530,
+    "n_participants": 18,
+    "n_muscles": 10,
+    "bootstrap_draws": 20000,
+    "estimand": "participant-level median across segment summaries, pooled as median participant-muscle; participant-cluster bootstrap"
+  },
+  "nonan": {
+    "n_participants": 29,
+    "n_muscles": 10,
+    "daily_metric_rows": 580,
+    "icc": "two-way random absolute agreement, single measure, computed on 3-trial daily mean waveforms; participant-cluster percentile bootstrap",
+    "sem": "sqrt(ICC(A,1) ANOVA residual mean square)",
+    "mdc95": "1.96*sqrt(2)*SEM",
+    "single_trial_rom_source_rows": 3480,
+    "single_trial_waveform_metrics": 1740,
+    "single_trial_icc": "one-way random, absolute-agreement ICC(1,1) over six single-trial mean-cycle waveforms per participant; participant-cluster percentile bootstrap"
+  },
+  "source_project": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-3/analysis",
+  "seed": 20261113
+}

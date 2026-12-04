@@ -22,6 +22,15 @@ revised_analyses/
 └── outputs/{nonan,gaitex,nordez}/
 ```
 
+For GitHub distribution, the complete directory is also supplied as
+`reproducibility_bundle.zip.base64`. Decode and extract it from the repository
+root with:
+
+```bash
+base64 --decode revised_analyses/reproducibility_bundle.zip.base64 > revised_analyses/reproducibility_bundle.zip
+unzip -o revised_analyses/reproducibility_bundle.zip -d revised_analyses
+```
+
 ## Software
 
 - Python 3.10 or later

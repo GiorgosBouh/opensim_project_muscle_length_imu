@@ -18,7 +18,7 @@ revised_analyses/
 ├── DATA_SOURCES.md
 ├── METHODS.md
 ├── inputs/
-├── plans/Nordez_Gait2392_protocol.md
+├── plans/
 ├── scripts/
 └── outputs/{nonan,gaitex,nordez}/
 ```
@@ -59,6 +59,8 @@ Some scripts retain project-relative input assumptions from the analysis workspa
 ## Scope and limits
 
 NONAN hip-channel source decomposition is numerically reproducible, but the released documentation does not identify the fixed registration between the Noraxon sensor/anatomical frames and Gait2392 pelvis/femur frames. Accordingly, no validated NONAN three-dimensional hip transfer is asserted. The Nordez comparison is static and covers medial and lateral gastrocnemius only. GAITEX is paired-modality model-output agreement, not direct dynamic anatomical ground truth.
+
+`plans/Retrospective_reliability_extension_protocol.md` records the earlier ten-participant analysis plan, written before the 29-participant expansion. Its original availability-sample scope and historical hip3D sensitivity condition are superseded by the NONAN eligibility expansion and hip-mapping audit included here. `plans/Nordez_Gait2392_protocol.md` documents the static benchmark plan.
 
 ## Historical materials
 

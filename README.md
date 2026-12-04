@@ -185,3 +185,10 @@ The current manuscript reports:
 This package is designed for public version control. Keep raw datasets out of Git unless their license and size make that appropriate. The `.gitignore` excludes common raw data folders, cache files, and large regenerated outputs.
 
 Before publishing, update the repository URL in the manuscript and add any dataset license notes required by NONAN, Dorschky, GAITEX, or OpenSim.
+
+
+## Revised manuscript analyses
+
+The revised reviewer-response analyses are in [revised_analyses/](revised_analyses/). That folder contains reproduction instructions and a downloadable bundle with the expanded NONAN repeated-day analysis (29 metadata-eligible participants), GAITEX coordinate and aggregation diagnostics, the residual-lag analysis, and the static Nordez Gait2392 benchmark. It includes scripts, participant-level outputs, analysis notes, and public data links. Raw participant datasets are not redistributed.
+
+These later analyses supersede the earlier manuscript reference numbers above where the two differ. The NONAN three-dimensional hip-channel reconstruction verifies the source export only; the fixed frame transfer to Gait2392 remains undocumented and is not claimed as validated. The Nordez comparison is static and limited to the two gastrocnemius paths.

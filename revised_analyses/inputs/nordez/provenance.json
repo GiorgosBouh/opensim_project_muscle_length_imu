@@ -1,0 +1,1687 @@
+[
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/README_MTU_length_dataset.txt",
+    "copy": "inputs/nordez/README_MTU_length_dataset.txt",
+    "sha256": "ba5e2a8a2c76434bb4daa8aab5b7d75adccbf9a4f163105bbbb6053ccfc57a80"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/nordez_direct_mtu_multi_subject_detail.csv",
+    "copy": "inputs/nordez/nordez_direct_mtu_multi_subject_detail.csv",
+    "sha256": "8b0f5605685179a10bb296e045fd215543790df1094da923774a8bb5c68dbb95"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S01.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S01.osim",
+    "sha256": "1c9f9db430ee1a9c8c260eeea93c938620387ee0d813d6dcd7fae749026cee88"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S01_GAS1_Static.c3d",
+    "sha256": "d37a20841756537ed0e6d9951358b8f0e0e51af6ec618090363c0d56950c2bab"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS1_GM_MTU.mrk.json",
+    "sha256": "acc409ba5eed391b71db2add41bf9a6841e043a8bf9877bbcdb9863b66b0cd05"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS1_GL_MTU.mrk.json",
+    "sha256": "dcfd272177d5ec4b56efad606d1bf588dcc154691d38020fd7aafac0849dead1"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S01_GAS2a_APF.c3d",
+    "sha256": "19dff339bd61d6165dc4bb8e08f6ea99ec99dedcf6334098b35784bd6c00ef2a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS2a_GM_MTU.mrk.json",
+    "sha256": "df60f0d0254b74f9a724ef2d2cec3891cc505a8ecfdfaa269fc15925ec1b945c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS2a_GL_MTU.mrk.json",
+    "sha256": "bb6d6517b05b9330073f1c16260e7bdc7f4cb29db3d6a329311950d4f6f30446"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S01_GAS2b_KF.c3d",
+    "sha256": "546e66a9a2916594597da4e8ef2bc7637e3ead697a782883b411ee2d6d513f44"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS2b_GM_MTU.mrk.json",
+    "sha256": "284c2d43f189bcdc4c46e4e67d72a5c2b7b159d3ad86aa890d3d9f43fa1fe3ed"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS2b_GL_MTU.mrk.json",
+    "sha256": "f0d8988dd816089daae9da2d8144c8257e2e196cda630fe8f583093d0810f568"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S01_GAS3_ADF.c3d",
+    "sha256": "7921cc525b5924e6ad3c954f6a30e6f76e337a7b1e15b394bc837f935dece09f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS3_GM_MTU.mrk.json",
+    "sha256": "b37d16739329133e067b92ccadcfc267203ce07fdba5975e4e7243739b2a60a8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS3_GL_MTU.mrk.json",
+    "sha256": "dbdb166a467227c1f23b7e200df19ac4fe126d1f98b831df155785906da60e7c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S01_GAS4_KF_ADF.c3d",
+    "sha256": "77850d97610de3ce2aa19bd63d4641fb23d865c65b1805d075727d75a01e035b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS4_GM_MTU.mrk.json",
+    "sha256": "5e5cf03d7d52c577db8641380403810a799fdba1af38bc67d36a13d0daef8d76"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS4_GL_MTU.mrk.json",
+    "sha256": "96610faec3e749062b290e989c21a89489eede34d68a55554378dd41d4ce33a0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S01_GAS5_Stand.c3d",
+    "sha256": "1b42a8c5dcedb4a5ef981d2cc3028d3ec5015149d412cc6d0e7c43fb0bd21446"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS5_GM_MTU.mrk.json",
+    "sha256": "c19b3f0b18334fb0f92a7ab15fb8ab3174c368c805e0a4bb3898d28dfecb68fc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S01_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S01_GAS5_GL_MTU.mrk.json",
+    "sha256": "46963bcdb53f7e50b17fc4d0e48ff791f9e30c26e2505ccc2901f2a2e5bdec7d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S02.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S02.osim",
+    "sha256": "d3e8894345db669db603b7da53d833c6e84c35cbd4319afec1e555c303558d9d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S02_GAS1_Static.c3d",
+    "sha256": "b2f79439759560a68b9702373fca66bce167898138c94d276cdc66d4a25bc947"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS1_GM_MTU.mrk.json",
+    "sha256": "82217d20e5a89ebed71bcf8fa25e977e222e4e26474f78b19d95edc8a53fa43c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS1_GL_MTU.mrk.json",
+    "sha256": "c74399a9e582679b51eac5c15725c47a2a6bb68e53460e7a82f2038f25eef0de"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S02_GAS2a_APF.c3d",
+    "sha256": "249726ffb4e31f1bd7832ec3c1c69a88fbd6fd03b3110cf517229ad640096a49"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS2a_GM_MTU.mrk.json",
+    "sha256": "7f488e802bc9886527065958d8bc38bba2e596350d5e341d0ca44e7ef0e09f3a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS2a_GL_MTU.mrk.json",
+    "sha256": "f391868fc3a63b719c621ecbd47a08f403a5867cefb6a7964018dc352830646e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S02_GAS2b_KF.c3d",
+    "sha256": "99291f347c5ff9d7dee0f641587b16284c40d21924ce1a7893ba4f1f6f9c3553"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS2b_GM_MTU.mrk.json",
+    "sha256": "3f64c533aef2a7cb6183d579139a772162d6d6d4c402dd465f8eae632c322786"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS2b_GL_MTU.mrk.json",
+    "sha256": "e479b781d611f68351aab6da3cabaae61ccbb6835aa42acbdedd5b4e9146a139"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S02_GAS3_ADF.c3d",
+    "sha256": "43b475f9f77d559b3237123d6a3192b8a9f9e73584ecee78dc3c8b25e8344057"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS3_GM_MTU.mrk.json",
+    "sha256": "fd822575b2f2e9366e9837ccaad02a12ed3786898d2bee1ec75727bbcd705d85"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS3_GL_MTU.mrk.json",
+    "sha256": "a5c31a3582c751c57e75670e783a0bae322e83cc6ecd5e36213435c485d4430a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S02_GAS4_KF_ADF.c3d",
+    "sha256": "9cd311f43a7907d62f0a656bf5fbfbeaf95c25c661f77b0cb2f521bda8139ae9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS4_GM_MTU.mrk.json",
+    "sha256": "83e0e071bbed3f823261763d2098fee129cfe2ab298f675f5101cf7e5ce94d48"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS4_GL_MTU.mrk.json",
+    "sha256": "53c1e617d83b85690c8e7a2540a0f023a2359075bf4c4b47a711102c702b509e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S02_GAS5_Stand.c3d",
+    "sha256": "bf21cb62509253a71d28b4fd120c3e23b238186562be35784a30a5d723264505"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS5_GM_MTU.mrk.json",
+    "sha256": "48e6d7c3d919e4e9dd6fcb0cebc7e9db1efb31782b9cad5edce200ea34aae8e3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S02_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S02_GAS5_GL_MTU.mrk.json",
+    "sha256": "44abbbf96213bd01dc4b73d5e8d3699f67808454eabf841ec59a80a46dab59f3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S03.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S03.osim",
+    "sha256": "ab7490c9e209782923d944a98f6911f25c5fd918fbadf0021e351ef7f3a994f8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S03_GAS1_Static.c3d",
+    "sha256": "ff7a2efe99c028f13aa12ad922e8553ab44c90fd857e4856ac489975af26a219"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS1_GM_MTU.mrk.json",
+    "sha256": "c0ad19842ba132d8a34cb9f3db49ddcf24f8189f8f3c67c90164776e32e89cde"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS1_GL_MTU.mrk.json",
+    "sha256": "0da6b19d5a76df892da08c4151f5161b4c01da747a22a8c7acd51ff59c670361"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S03_GAS2a_APF.c3d",
+    "sha256": "aed5598e2de6728a86dabff1699c348b09bdbcd03c6e99fdc38c7766a661bb4c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS2a_GM_MTU.mrk.json",
+    "sha256": "b1e9e0d7a085c1e4f4005f7506418d4817df65e15c395d8cb41979d7bcfb7287"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS2a_GL_MTU.mrk.json",
+    "sha256": "dc7011f5a1a1b34df2b07cff06ee4035c75b16e78e620a3fc83e9d74656ceb7a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S03_GAS2b_KF.c3d",
+    "sha256": "05d76152c6c0afbd06af79c03696b1af1916dbc4e7ccf687226cd1f7b7375f83"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS2b_GM_MTU.mrk.json",
+    "sha256": "2662d02358377dc6db69dce892bb1baf235c9bbaddc2057fba96d9f45bc4bd4b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS2b_GL_MTU.mrk.json",
+    "sha256": "cf314395f92567463c63f101e08d90e48bd5f1f310b973aa849a1d9228d58473"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S03_GAS3_ADF.c3d",
+    "sha256": "24f0d6a3179f3c4371223aa3d84b327467578ea7344827650543eee7caec4473"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS3_GM_MTU.mrk.json",
+    "sha256": "2e4668361fb6b58bad5aace756dc7bac9985b4c41c8f44b64d94f05f67cbff18"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS3_GL_MTU.mrk.json",
+    "sha256": "7b644c40e1b5a29fbdc4aa46df28e37ff19cde572a9d0537da7bdb33c01fed51"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S03_GAS4_KF_ADF.c3d",
+    "sha256": "b020a56e79efc5e05a82c6317dbb4cf80e72aa42958a688fc6c880f9cff2f093"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS4_GM_MTU.mrk.json",
+    "sha256": "cdb2b35e60c4a308ffb22a82f18fec262211b19bc0f9598aa683807f5a8217c7"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS4_GL_MTU.mrk.json",
+    "sha256": "33a5e8c95e635b7cf93485d73b08697f018732197746d8e9d72e0280ecce1e6a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S03_GAS5_Stand.c3d",
+    "sha256": "5cf1f117bc692613feb0b8456d212af7167f385c7507c8f7fae32b31e482dc37"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS5_GM_MTU.mrk.json",
+    "sha256": "98c261eb49ec63b239c9b47e3784ffd39e59ce0b96f4b7954bbfd2bcb2ef251a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S03_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S03_GAS5_GL_MTU.mrk.json",
+    "sha256": "e41a547d70b36faf9e0d933075c1577fc5e298d5fadb7d7698b8f74aea6f4c8b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S04.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S04.osim",
+    "sha256": "f15cdfca39cc745764a424c3f728c62e3a26744b9b3f22ed4da4b8aa4613d1bc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S04_GAS1_Static.c3d",
+    "sha256": "3de1397cc92ac873cefb29a62a77d8efd63b1af5ac68d8010dbc67ed0194b173"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS1_GM_MTU.mrk.json",
+    "sha256": "7194ad216b477cf7ffa00c311c285e37f7d7698d78db7a4d04af8a3934ded5b0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS1_GL_MTU.mrk.json",
+    "sha256": "e1482a2f2e01b6fc0c1d42a723432c6eb88a5490caa44ff3f900bdacf8f57f5a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S04_GAS2a_APF.c3d",
+    "sha256": "b67338012acf82f6204b896090abbdebdfa657edb0c3eee359bde4239c0c9dc3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS2a_GM_MTU.mrk.json",
+    "sha256": "1f59b37c30d28535c6defb7485e6fa8b3c6119981c048212c7cdffead428c89d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS2a_GL_MTU.mrk.json",
+    "sha256": "b556f98d0da1988766b37507f074be1ea6de273a859b9987e4bfd8dd032c78cc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S04_GAS2b_KF.c3d",
+    "sha256": "231decf09070891fa435fd3bc6a47a81d2d91001687d49afc676e87601aebb59"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS2b_GM_MTU.mrk.json",
+    "sha256": "90653c8ce4d7f1688e9e4af0e332c5555f7bd05118409a5890528b31cfb857cc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS2b_GL_MTU.mrk.json",
+    "sha256": "abd0b9390e02a66dd07b452f5c329441390caa84ed1adf6f27060632748a1ca7"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S04_GAS3_ADF.c3d",
+    "sha256": "ee8e2d82cff483fd84432209b09fbeb19d93ebe1f19cc2274641c87c4c2b5ddd"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS3_GM_MTU.mrk.json",
+    "sha256": "39194bff3c790cc9585fcef966f332d249df6eefe36f18897e758fd7797de35a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS3_GL_MTU.mrk.json",
+    "sha256": "3417dd30cae027d04be4132ae6161d3a75dca42d413811511e37e64ac41b6ddd"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S04_GAS4_KF_ADF.c3d",
+    "sha256": "9f884fd283bbca81861e80625d659e605c0819933b5eb60545a7f0184da4f4f3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS4_GM_MTU.mrk.json",
+    "sha256": "d62c03f32fa89705021c4ccb8d605b2c563b205d1dd96334cbe979384898a329"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS4_GL_MTU.mrk.json",
+    "sha256": "c9d2eceb08083923a82b9f3df1706e2e696e8772a2c589c2b8995df5501ceda5"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S04_GAS5_Stand.c3d",
+    "sha256": "d1a39632573948faf82744ae64d3a27b6310c2ab656d59e57c9e64dd17c797c9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS5_GM_MTU.mrk.json",
+    "sha256": "e1d63be67db144cf0e8dcbae86a5f61d5d04d7b6077e9247ed07d79e2d010b0f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S04_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S04_GAS5_GL_MTU.mrk.json",
+    "sha256": "4eec8a1098e35a8dbfe23a85cabd714904f873d26dedb4a24fe3d69326b10a6d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S05.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S05.osim",
+    "sha256": "02c5a003faad00d0fd9ef8164ee02013684e1451ad754b7745ecd0de8a1bcee7"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S05_GAS1_Static.c3d",
+    "sha256": "db28261508c87c324172879b3a3a6a342ebbce1764dec046c7891ad67c3ddc6b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS1_GM_MTU.mrk.json",
+    "sha256": "e3991b63bd9e3f9a861530265fccb08af280076869383e3f107f94cca5b88959"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS1_GL_MTU.mrk.json",
+    "sha256": "49062fdd6948ded15597bd39ffefd0a36d2ea7da621d01f5d135040dff3d7190"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S05_GAS2a_APF.c3d",
+    "sha256": "cf201033f3fd6d5875e0e4b9f23d67a07cf2f4a37cf29a2e250839c3e848681d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS2a_GM_MTU.mrk.json",
+    "sha256": "591d4fc81cd0bbcbba9308b9eb37e96255976d4c982d498a4a51f15881ce5314"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS2a_GL_MTU.mrk.json",
+    "sha256": "99a1d105a0af14cd2bc25f5867d0b03589f819cc0c2f7ae28ea7425349fa84a3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S05_GAS2b_KF.c3d",
+    "sha256": "1caef61854c9c40cd033be0c019860cd2599ff4f6ea6fd8a11e73013c1221dd8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS2b_GM_MTU.mrk.json",
+    "sha256": "d47c299bcfddcc3adbb259729bf1a2a9b7a72b3fcaa603da9cb19d60ca79cf87"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS2b_GL_MTU.mrk.json",
+    "sha256": "c7029054fb92f07872c883559d47bd4b54dd36b37ab3a646de6d51a4019d8667"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S05_GAS3_ADF.c3d",
+    "sha256": "94befc8bdefa0de89d35daa5dbad5e938364ad7f0ef27e28b12520c63ab333ff"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS3_GM_MTU.mrk.json",
+    "sha256": "506c67b2855ca09493f902ff3f6328e4c607e37525bc8138e80bcfcdee215e1c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS3_GL_MTU.mrk.json",
+    "sha256": "98c67dfd70fc8d4d65ae11f59ab3497bacc4ae68c35de77c3a0cd28eea4193f3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S05_GAS4_KF_ADF.c3d",
+    "sha256": "0fea763f894ddf3f0d8ab06eabb39ddd6ca8e8a8013b3ac531fc776402e9b029"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS4_GM_MTU.mrk.json",
+    "sha256": "fdbc78651ddcfbf69d33037742f63c0d61a1d525414bf859e9ae4c554dca8e1b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS4_GL_MTU.mrk.json",
+    "sha256": "e06d63ec0ba33131859c3732064c457867b3826e99a5e746d2c12130274ab705"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S05_GAS5_Stand.c3d",
+    "sha256": "886c2ea557bcf36d7406aad8df2fef0ab7ddf1ef1687788620bfe56b53c05b1e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS5_GM_MTU.mrk.json",
+    "sha256": "1c37ede283cdfce44f2e9a0ac5d7f3b09aa900a5e12c92158cf53b3bd3fee814"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S05_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S05_GAS5_GL_MTU.mrk.json",
+    "sha256": "c86f1c34d493d895c9b8a370bcb0cab871fb91ea11a1ec6d38cbf124d90eb31a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S06.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S06.osim",
+    "sha256": "c4944aef1157009becef35f49d5db68e3030c6bb427a895268b45bafe8b376e6"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S06_GAS1_Static.c3d",
+    "sha256": "f3a826de57526948c97701a216f831d8086c6eb1864659c76ea5b9e12a5e7c82"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS1_GM_MTU.mrk.json",
+    "sha256": "e19599eb5fce123d97c8a37cd7820726eadf5b2f44e7c8cc6b397488a4113c09"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS1_GL_MTU.mrk.json",
+    "sha256": "3cb6f4c5a0d21f329848a8acb7c7e9f6c3cc6c8763250b97bb8bab1ed296c99c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S06_GAS2a_APF.c3d",
+    "sha256": "34d5d75a916f542ef530133716f90f0d126d221f8686bfad5537b5d5c261be41"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS2a_GM_MTU.mrk.json",
+    "sha256": "d133e046f9263b2ee0a1384c7b7b24c63720137cc65f0205317ac83e3d92042b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS2a_GL_MTU.mrk.json",
+    "sha256": "2e1ed6b36022bfd66a3b270e6c9ee7886d7df3a61c7a618a933ea04ff56ee2ae"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S06_GAS2b_KF.c3d",
+    "sha256": "164491e54e5299111a8ffa6efd6a70438fcbf2330159add895ca80cbaaf27548"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS2b_GM_MTU.mrk.json",
+    "sha256": "ae72bc10c46dafc231f3f8aba357dba7fb0c67c4a7f7330ec898dcc03d0316ed"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS2b_GL_MTU.mrk.json",
+    "sha256": "7b336636192da75da4d1dc9cde2a3f8b08b5b8fee47f18cb694326a836de8816"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S06_GAS3_ADF.c3d",
+    "sha256": "04fea931438196ca8299088dbe062aef798374dfc2dbf3fc91c1726ced0b3fc2"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS3_GM_MTU.mrk.json",
+    "sha256": "0e763287d2c4609192353a1f1fdfecf74a117484ba5b19825d52c78f7e463f94"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS3_GL_MTU.mrk.json",
+    "sha256": "2a2055eb210c09e9096d5fc523fe9cbcb1b8f7aadf8bfb2502289c2fa4be6559"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S06_GAS4_KF_ADF.c3d",
+    "sha256": "5446f22f0b574e61816ee5aa20668c163294361d78f6b0999fdfcd18d0812c84"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS4_GM_MTU.mrk.json",
+    "sha256": "58ce8816162ef2766585adace4f3db753ab80f7db2e1b0193f263625840aac19"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS4_GL_MTU.mrk.json",
+    "sha256": "e9b0c3f8788bcb71b27a1d6173fc376dea2c34e67e0abd39d528859c39fd460b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S06_GAS5_Stand.c3d",
+    "sha256": "30ee34de41508a8952e984097940dc34757bb76ab3bad51646c69e996021de81"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS5_GM_MTU.mrk.json",
+    "sha256": "df0f1c2b7ab50f34faf9f657ee40e7f3eb038ab674f6efee1cd9d569a215fc9e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S06_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S06_GAS5_GL_MTU.mrk.json",
+    "sha256": "78298f7d7c5a3cd466cef29cfd255c8f12adcc92a90186f28aba49052876ca57"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S07.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S07.osim",
+    "sha256": "e3dc9adac0fd20f7c89ba60e7e09ac3715cf484d05b63e0234f6bf44814e0772"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S07_GAS1_Static.c3d",
+    "sha256": "7d851a73e985968f3e48604f650012379d5489be42ce3551b5f4bd7b46acea1d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS1_GM_MTU.mrk.json",
+    "sha256": "d9b51f7f0402718c04b9f3f24edd564a5d542a676ee8093d858f410a302653a7"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS1_GL_MTU.mrk.json",
+    "sha256": "1a948a725776753caf72d900c9da1b5b602c69a2285741d9edfb8088ed7fce21"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S07_GAS2a_APF.c3d",
+    "sha256": "6223c8190d75a568f907be085051b25452c72b43ce15094f558bbe636e791152"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS2a_GM_MTU.mrk.json",
+    "sha256": "d4e4ed503ea5b89f461160179ab1a5aaa6256424416d4d04b10231cb2826bc04"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS2a_GL_MTU.mrk.json",
+    "sha256": "b28102f5035823bd36bbf15c1154353cb3f4cd7069bf1965c70b4e6462121688"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S07_GAS2b_KF.c3d",
+    "sha256": "1f6829b51a573fd74a681e5ea544b7ab841cd03bded9db921d9bb5c2c8cb0d1b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS2b_GM_MTU.mrk.json",
+    "sha256": "f5d4934f410ff9c7647df2c20d59b6050451f6f24024fa31a1ea39d1c40dea22"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS2b_GL_MTU.mrk.json",
+    "sha256": "8ae60a24878300d4b95129aa9930b926e4ac1d4dab31547156229dc1557954f0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S07_GAS3_ADF.c3d",
+    "sha256": "3851ad51dee596e84f5690b346e09a29c6fd9ba7a38181731e7240b9fd12f315"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS3_GM_MTU.mrk.json",
+    "sha256": "0dfccd1c5bf8ed5fd4ccc926421a285cdf0d1d8f433e90fe20b67c9aad54e4ca"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS3_GL_MTU.mrk.json",
+    "sha256": "73838c97772ccb8f1811d28adf751bd98db081b31fb7a2afe72c2e9340cbb411"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S07_GAS4_KF_ADF.c3d",
+    "sha256": "0c6f290ff420224930c95dd9fd5305ef281f3a53de5564587a076c936d00cf4a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS4_GM_MTU.mrk.json",
+    "sha256": "2a67afd12016e5835c838b2689d1357cbd6060db54358ceef192858859d382d3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS4_GL_MTU.mrk.json",
+    "sha256": "6ef3361735a8367d1a3484ffbbb71c5544ea80e30d301f74a6c291220a4de575"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S07_GAS5_Stand.c3d",
+    "sha256": "7a3c90d1fea857e265cfc29d6d0998de40285f78793193d65903862a3144cbe6"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS5_GM_MTU.mrk.json",
+    "sha256": "325f59768bceeb406132f88e605ef7658869fb899737c4449bd06d8135d1441c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S07_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S07_GAS5_GL_MTU.mrk.json",
+    "sha256": "2ea922506ec1012e2de72747b7ccee7abc9f5e4b21d291efe22604bbf024ae1b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S08.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S08.osim",
+    "sha256": "e67a9a46a4b54b10867a3b6948591e7de625ff4da0c5300830f94c1b7451f26f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S08_GAS1_Static.c3d",
+    "sha256": "9f85944ada83bfcdf590d048bc8e4f1da7b38a0c7dbf3127ea54fe2554048b2e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS1_GM_MTU.mrk.json",
+    "sha256": "ee235022871d15885258bd193fd990365ffe687939a9e33bf5d0de9cbfe948a7"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS1_GL_MTU.mrk.json",
+    "sha256": "c24491341cad6575c0615554f26962d25ab386d456c46b15bdbf28394c0218bf"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S08_GAS2a_APF.c3d",
+    "sha256": "1501a0bf204b5f920cde3039f520a4baf58ffa3d9dc5cc224c2754d991e68416"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS2a_GM_MTU.mrk.json",
+    "sha256": "ce02bd553f92389e54bfde4d2ed5a891516fd84f22000886e40ab2f0fa87356b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS2a_GL_MTU.mrk.json",
+    "sha256": "dbe042775fb5958e662a4a3920fb92eadbf15ec755e50c2ef0042ee244543e7f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S08_GAS2b_KF.c3d",
+    "sha256": "e97907da2745aeefa63b8435601d375e537bde494de57c07f2a76797bd35d5da"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS2b_GM_MTU.mrk.json",
+    "sha256": "ddef2887630e0799a67767f2f66aca679cf79be5d4644b8adf51fae3d304e65c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS2b_GL_MTU.mrk.json",
+    "sha256": "e4502faa86c8eae9f208138a6183d75efc4d393a6952e1f7687f158e48b9e8e3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S08_GAS3_ADF.c3d",
+    "sha256": "cc32b66a7af5934f0294cd93d7557d50eb697387e8e2d8e397fc586ca9f193ec"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS3_GM_MTU.mrk.json",
+    "sha256": "cbfdf4230288106aad18967a11de29e432a9525849a65f764227bfb171f7c2cb"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS3_GL_MTU.mrk.json",
+    "sha256": "2af18d8dbac84fb3e40090a8e73eb082ca6a2258ac3720f46ee5afb664dbd960"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S08_GAS4_KF_ADF.c3d",
+    "sha256": "fddbded063bcfba18af31373d0abc6ab28c79535ea5ab90b40087a507098677d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS4_GM_MTU.mrk.json",
+    "sha256": "2c8a702a023f7a6deac767dd3910c9779b00a2feb65bf5fb380a463de8fc38dc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS4_GL_MTU.mrk.json",
+    "sha256": "48ed5cb5775a91da42eaaeebc374e870106ca670e07bf8c6770716409e7bd00e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S08_GAS5_Stand.c3d",
+    "sha256": "041b68409072fbb02725ffa136430138e040cbb3eddbcb72bf6cb1e2320283bd"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS5_GM_MTU.mrk.json",
+    "sha256": "e8bf6e839d184f7d8403a16175720578afc8740703f30fc027d52566a6f651b6"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S08_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S08_GAS5_GL_MTU.mrk.json",
+    "sha256": "14e3ae14821ab02c876e4fd150a2fd3a8ca854258cc0c35ef748d57b07bd21af"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S09.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S09.osim",
+    "sha256": "98e226d65f5e8cdc8c272e0e077634dc0a5b688587a4967da53f8b9c75f3e9d9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S09_GAS1_Static.c3d",
+    "sha256": "8765482a9a03dd0fb7a382e3670f10ac3589bf5cc0d68b98312c344c88719007"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS1_GM_MTU.mrk.json",
+    "sha256": "d98de15c4e992c9746265b0d0d72fb972bdc20653281c926fbea6c783fcc71d1"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS1_GL_MTU.mrk.json",
+    "sha256": "db63b78aac242bc8cd2c5a75663e5ba30b76ddfd26bfe8ce06bbf6d5a7a63599"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S09_GAS2a_APF.c3d",
+    "sha256": "bc6dfd83f0fdc1fa1ada2211b6f0fc2c15a2e0f09ebe2174d9ffd6082febaa55"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS2a_GM_MTU.mrk.json",
+    "sha256": "c9a3dab4aa115df4995b4ea577f888c5180932d705c17b6407cd846e75287345"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS2a_GL_MTU.mrk.json",
+    "sha256": "ccd0065dc31361ed51d45a1ba0044f60d67e45dfbecf5f2f09402caab46e68e1"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S09_GAS2b_KF.c3d",
+    "sha256": "4e9c6e9c88c4248de4b465f7cdcdef9f8d4e4a84f9741695476370f28bddbce9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS2b_GM_MTU.mrk.json",
+    "sha256": "ba4049e84d48010ef5315586f274c73a9277ab7d3d0bc0337b2125b1b51c050f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS2b_GL_MTU.mrk.json",
+    "sha256": "5b58873788f37e74292c72646a4cef003b6452e20def499ad070cbef5433899e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S09_GAS3_ADF.c3d",
+    "sha256": "f2cc0602bc710a55d439ab748b7671b98ae6192f54e9a64f5deca86e850a4af2"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS3_GM_MTU.mrk.json",
+    "sha256": "cd7421cc8e5d0b23de90a87f688ab25f1f31789f598fd704b4a653d0c2654fbe"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS3_GL_MTU.mrk.json",
+    "sha256": "a13b3c6cb4b62481cac986b241ce9b2c58039f6d6b89fe45465d01242bb3cb9e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S09_GAS4_KF_ADF.c3d",
+    "sha256": "156e3521f7cd3d511a5109ff517a0288f140c51570ad93cb669e0974e8af164c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS4_GM_MTU.mrk.json",
+    "sha256": "cf4b9c5db4587861f8f8b3582a973f3b995b8687432a9a8f864632479aee6c8f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS4_GL_MTU.mrk.json",
+    "sha256": "a9af8a2ca61ad69191ca00fa774108d3cea70bc602cc1102d304239f90bfcc0e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S09_GAS5_Stand.c3d",
+    "sha256": "f5bf2a77264e1f7fde5f302628ecbc22db5d0df01f10c49cd9f538a3b46c9715"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS5_GM_MTU.mrk.json",
+    "sha256": "a4134a1013e027181009f05c7444889e1105026aff548ab1558e7149d6b6bbc8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S09_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S09_GAS5_GL_MTU.mrk.json",
+    "sha256": "7a194d58159f34cd38e391b0f4d832daa205fc07ceca7237eb4edbeac548a9aa"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S10.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S10.osim",
+    "sha256": "953737295eb971b1f808d19150846ec4b219e01ee3b269ef001b308c5406a319"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S10_GAS1_Static.c3d",
+    "sha256": "32ef2884e7d03907f85c5ba18beb26a4cefe5db368fadb78196397b8250005db"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS1_GM_MTU.mrk.json",
+    "sha256": "bf8f577056a2b0ced00cf3e536938e67e123ebbe94c13a845f0edc66e2e5af9b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS1_GL_MTU.mrk.json",
+    "sha256": "43ff5d69723f6d55fbcfdbf02a6831ada62ebccc05642b063bcf887fd3db19be"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S10_GAS2a_APF.c3d",
+    "sha256": "541a0740ccd2d0a96a4a29e0802c1d3e5e7779653459123045028ba98587f73a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS2a_GM_MTU.mrk.json",
+    "sha256": "fc683020b9a1236115bc39adb6a36abf0cff7fc07699ae6d58b1b73133bc4ed1"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS2a_GL_MTU.mrk.json",
+    "sha256": "318bf77715395f186893861471f1efb4ddd458bc70ed348f1eaa34dddbb6fff1"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S10_GAS2b_KF.c3d",
+    "sha256": "35b57ce3888facd923abef89350e007be00f6b7aaa381d45f5c41fa48494a53b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS2b_GM_MTU.mrk.json",
+    "sha256": "55c533a6e382645b22c268f0c169851158313d09d7051a31b7aea9ebb9159f3c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS2b_GL_MTU.mrk.json",
+    "sha256": "3109ee620ce50bd04f34787a1accb270df2851406630d01324720237205c2438"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S10_GAS3_ADF.c3d",
+    "sha256": "0055e4aa6c2529b5d0e795620a520187d25a8912f6fc6b3e490e5203582e4c1b"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS3_GM_MTU.mrk.json",
+    "sha256": "a37915166c59ba2a6cd5d01c35502b5e60fd7a8972d2167deacb88a871e88bb6"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS3_GL_MTU.mrk.json",
+    "sha256": "0bf2bcbde86b0bdbab1996223f968906ec36384e77db58a7af49504a11202230"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S10_GAS4_KF_ADF.c3d",
+    "sha256": "247a68cd016546056ec6d1e0bc27c3ff39d5fbe2c9ac0e5e943913dd8a277439"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS4_GM_MTU.mrk.json",
+    "sha256": "b96b3137bb268f45c2baea0446686fad5eb524a01601065f1741628d61acb787"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS4_GL_MTU.mrk.json",
+    "sha256": "24c724341bd3f0aa23e99c546f1ac8289658b2ddf5cd433c16848b4ac4c49f93"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S10_GAS5_Stand.c3d",
+    "sha256": "1743da6bffa1d758dbfd428d9bd24198f5fd8b84b3dec5a4de31ce724aea4b34"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS5_GM_MTU.mrk.json",
+    "sha256": "4234d25db56c2da21fab547e2bdeef11bb1e3237196027a4f9fad13fb1e55e01"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S10_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S10_GAS5_GL_MTU.mrk.json",
+    "sha256": "499a05ec0e22189879f93807811181ff235522714103ae4f06bc265eea10a614"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S11.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S11.osim",
+    "sha256": "d2af417bd602169cef444bb56e51cbb5a1fb23901053b65ff96ab2217d68bba2"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S11_GAS1_Static.c3d",
+    "sha256": "40d54fd4c78e04816e18118be690355a0789a7e4c873b394808c1593e4dd6b51"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS1_GM_MTU.mrk.json",
+    "sha256": "91af9e6bde927a01a90fffe0781059b0993d183d894c713fe30a6702ad50a444"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS1_GL_MTU.mrk.json",
+    "sha256": "7d9f39f0a537669ffc678a1313e8dc3bbc5b9060060aea2278a7df1432990012"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S11_GAS2a_APF.c3d",
+    "sha256": "adcf5b5bb517145b0dd770fe5dad34859f0a782b28d4de0f41f41f329aac6503"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS2a_GM_MTU.mrk.json",
+    "sha256": "cb4d6c47f943d81b6475908b05d864e2821602c006961c40d40b3b1b1bc4bbe4"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS2a_GL_MTU.mrk.json",
+    "sha256": "b95222a4463ec34e1ffda77b58f526c2568001292b4acb54045553e1b57121dd"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S11_GAS2b_KF.c3d",
+    "sha256": "1f0181e1f6c49e24179e0bac8334d82099dc6309d4b0875e4b2a1c1bda2fb7a5"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS2b_GM_MTU.mrk.json",
+    "sha256": "92b6df6d305bf40eeca31a92246a337872c31eaf1415e3aae4c90b0c051cfd7f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS2b_GL_MTU.mrk.json",
+    "sha256": "4c20379b8af892a357ff80c90bdc709fb4f10ca45c44f1f96e32fef57925dba0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S11_GAS3_ADF.c3d",
+    "sha256": "3a0013cd5ea4d242673466bdaad95e2ff9ccfb963a35564b8d409f1bafce016c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS3_GM_MTU.mrk.json",
+    "sha256": "19caf6b3b488cc825d3f4a17d023ec9900f73371a2882372c15fda32d9e29a7a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS3_GL_MTU.mrk.json",
+    "sha256": "212b579c9d17a079205feb5efc2d08dfb5c24ec5e795d7476302756633da1440"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S11_GAS4_KF_ADF.c3d",
+    "sha256": "66e21e914c89972c5c0d215ddb904d01a437773eada5a622dee62687cab9f14e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS4_GM_MTU.mrk.json",
+    "sha256": "590beb3d9d84fe253a1d6f1050693f5e28f862dd634fa31c472902f4cc8a9f18"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS4_GL_MTU.mrk.json",
+    "sha256": "8ed2f5a8f07e2776d7b9c74756e3c25efca172b3e136f09431bad19248239ad0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S11_GAS5_Stand.c3d",
+    "sha256": "51af3c2669e171ef41264a7f64d9cd16b9b2e211c85c07ad6b3efef763cd2243"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS5_GM_MTU.mrk.json",
+    "sha256": "6da2440bbfacedc84a654dd0d298eec4aea363fb309ea81eeb5ddcc1574af089"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S11_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S11_GAS5_GL_MTU.mrk.json",
+    "sha256": "070f791a9d74c9390f0c9d5a661e1f17df5e2dcbd9514e8f6bbeaa1f25f85cb9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S12.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S12.osim",
+    "sha256": "bcf244c01942ccf5106c1ded3cf6e4156f4d7967a5c21b377baedf26370a647c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S12_GAS1_Static.c3d",
+    "sha256": "0f3dc70572265df3876fd43620912c74e839864448a3e2c6f0d40d205c1c1519"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS1_GM_MTU.mrk.json",
+    "sha256": "3fd75a0a2c4b29f07f9359d8efbec08b3157947daaf259dcad7f0a5ba1e36595"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS1_GL_MTU.mrk.json",
+    "sha256": "d6bfaac572d79bcd5738659a03f0c3e8d6eb73d0f63df584a5a518d2f26a8b61"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S12_GAS2a_APF.c3d",
+    "sha256": "8df49b297a0227ba55a8906119ddc5880e6c9fea7a91af31d929fc33e66266f2"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS2a_GM_MTU.mrk.json",
+    "sha256": "988014ab513b7c246c51ff1530f47327bf2b909a1ae46bb1faaffae1ff6980aa"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS2a_GL_MTU.mrk.json",
+    "sha256": "224759b2a0db81e306fdee448f600f8ba403a911a91dc0202a4eb4a7a0ab4b90"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S12_GAS2b_KF.c3d",
+    "sha256": "f382eb9c3d8e2d9af68139a4823413113afae2554a3189c599305a851021e349"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS2b_GM_MTU.mrk.json",
+    "sha256": "70b6384f05f30f894ee8a2b544c35c24b2f7e262903b2b18ea9d6d45ac63be23"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS2b_GL_MTU.mrk.json",
+    "sha256": "5a8791f3dbb999362e2b22af00abe6ed22e80df5c8a7fcddf65a2554ffbe53a4"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S12_GAS3_ADF.c3d",
+    "sha256": "c6506fb990d5834469e52f2397712fc8e2f292276f3e894e12c90193389e4d30"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS3_GM_MTU.mrk.json",
+    "sha256": "ba1782d0ae763ce08ba9b976fed89dda0d2e1cc4653c37c6499173903eb578c0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS3_GL_MTU.mrk.json",
+    "sha256": "e732d5803e95d54f94235c7665a4e84a5faef0cbf6a7956fcdcf8bdcd87be8b2"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S12_GAS4_KF_ADF.c3d",
+    "sha256": "9a27667116d4d7e8d7c6b8e26bdc17371a5b44c7d9ef11cea94bc80ddd1463f3"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS4_GM_MTU.mrk.json",
+    "sha256": "d5d391077ac0e86e453dce52edcfa72dc4d3f8b1cb1c5357c3217f5eea81fb8a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS4_GL_MTU.mrk.json",
+    "sha256": "2214794140036c470b2f91e6db9df79d41f6845a6e0ae09fb13e151733db3ade"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S12_GAS5_Stand.c3d",
+    "sha256": "30d4faa51a5b57479885fba086199b185ea18a30588d17d990e479b5dac4d70a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS5_GM_MTU.mrk.json",
+    "sha256": "72721509e1c69853d1076c07373135818bd02f1f9a55d73bc3dcbf9e7ea864ca"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S12_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S12_GAS5_GL_MTU.mrk.json",
+    "sha256": "840792256676a4445d71791f20237ac90b9a9aca75008c1fb63fd2ee362a35dc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S13.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S13.osim",
+    "sha256": "0bb46ef1ffa8f5cbcc52b3646ec7c0ae7cc4a642b900b7b736a7f957bdd2e9f9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S13_GAS1_Static.c3d",
+    "sha256": "71b9ae35a76ea7cedff350a0ec34d1b15bb9f2fb82dc25473d43e677fafd2b66"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS1_GM_MTU.mrk.json",
+    "sha256": "cade587310b8d3364c374707a7c27e9e7166e03df85efe022cd2dacf9b7210d9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS1_GL_MTU.mrk.json",
+    "sha256": "026bfb4feafc10611f937bec5af4e7d2205fd6a04bd7fb4387c7a76a4ff1850f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S13_GAS2a_APF.c3d",
+    "sha256": "58bf43e65cad61e6678bb757b58a847c9aa3fb448a85793e0155ab96b91b90b8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS2a_GM_MTU.mrk.json",
+    "sha256": "53d53e78f7d7d382e0ac2ccd2cf7c6f9728b582ac884a5c9619aa62e283d09d4"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS2a_GL_MTU.mrk.json",
+    "sha256": "b86edb4f07cf309d03e304b62d296b0af962efdf1da7a639d02c0b1268bdd48f"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S13_GAS3_ADF.c3d",
+    "sha256": "999396d387499803e2159e980143bf8567ff25d681d49768f3541ff48c6fddb8"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS3_GM_MTU.mrk.json",
+    "sha256": "57d3bc78a142134a1f5a5e108c08534a7f2c6e6d7a5868df25b4eb01645500bb"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS3_GL_MTU.mrk.json",
+    "sha256": "3fa0fa49bbce57f0e9e640cf6407a710571a4580d6a83856a6a37953f8513583"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S13_GAS4_KF_ADF.c3d",
+    "sha256": "4847747487d1170e29675e824f642994256b071e13dd9af01deaedd124026442"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS4_GM_MTU.mrk.json",
+    "sha256": "9e22d6a97ff9f0693511e158b8507c625a99b238cd1839a53068e71a379a8743"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS4_GL_MTU.mrk.json",
+    "sha256": "088da5fcfdc1631f42a8868eb88c726a12d5e879f194be9987db995b6c1d1571"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S13_GAS5_Stand.c3d",
+    "sha256": "02510392468d846708c5d3610d93a09cad269f6981b7fc23790b08743c5407fe"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS5_GM_MTU.mrk.json",
+    "sha256": "c759c0985b458add5fb9eaf35da0525729c84d22e7d7f1b2c079883a5959e167"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S13_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S13_GAS5_GL_MTU.mrk.json",
+    "sha256": "a8fec23b232b7452620d191186892aad0d6daa77cedb9b16f4870e569afcc65a"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/Model_RaabeetChaudari_OS_v44_S14.osim",
+    "copy": "inputs/nordez/Model_RaabeetChaudari_OS_v44_S14.osim",
+    "sha256": "f2eca6bded873a6ffb76261385ff9a395a589fec3569f0c8e5922978c6c5ffb0"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS1_Static.c3d",
+    "copy": "inputs/nordez/S14_GAS1_Static.c3d",
+    "sha256": "697a9533a71fa180c063dd76f7ef7a2a58c6b64a0a87be1df4ecb3f83d96226d"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS1_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS1_GM_MTU.mrk.json",
+    "sha256": "bd5aada5db2f9c0cd2f45b79b4803ee2eaabc7098f1826de8e161d6b2910adb9"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS1_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS1_GL_MTU.mrk.json",
+    "sha256": "6f62af8768f95d4d3209ff3b776ab19f80f35381d5864a4ca58e21645e076706"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2a_APF.c3d",
+    "copy": "inputs/nordez/S14_GAS2a_APF.c3d",
+    "sha256": "9052e6fd9f2f7c0df5410f61c81216c2f6260303c3a10d0a205dec3805d31307"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2a_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS2a_GM_MTU.mrk.json",
+    "sha256": "6f067675446ada38af490f95e26353fc3d1a0114b0115c81f98d30325b3f18fc"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2a_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS2a_GL_MTU.mrk.json",
+    "sha256": "d980374e3b66edfc345d5aae0db8b87c81094c7b5eaf204fe9d82824537946e4"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2b_KF.c3d",
+    "copy": "inputs/nordez/S14_GAS2b_KF.c3d",
+    "sha256": "7d5fff821d094efdc487ef35780455b32eded04827f80097a19dc5d05bc9fb10"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2b_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS2b_GM_MTU.mrk.json",
+    "sha256": "65e7814d4a9f0af0bdbf4aa52ac989d46c5b5ba1ddebd2475e7d87116091f341"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS2b_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS2b_GL_MTU.mrk.json",
+    "sha256": "d7322bfa18130d89701d2263a483cd5f56697a15cf7e91ad8c79eba8563a4474"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS3_ADF.c3d",
+    "copy": "inputs/nordez/S14_GAS3_ADF.c3d",
+    "sha256": "ee291ba1c71d2b349c5d633801fde604ad72670f2298c4ed22ae5bd33015b251"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS3_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS3_GM_MTU.mrk.json",
+    "sha256": "423be3bb94b06fa827e7efe6f312b16bbc093ae56a22708569de629af4d2c770"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS3_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS3_GL_MTU.mrk.json",
+    "sha256": "8bcf5571abe65cdc5868d4e92b82576ae3fd1205ea2235446d8453c0dbf02e28"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS4_KF_ADF.c3d",
+    "copy": "inputs/nordez/S14_GAS4_KF_ADF.c3d",
+    "sha256": "30ec9068fc34b48b693cf0fd173c93163f4d73201a98816bbb4a3cfae9fd06ce"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS4_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS4_GM_MTU.mrk.json",
+    "sha256": "d7ef1b1a845ecbd3946a00a69d847228aac948ef210f21ef267f47c79cdc413e"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS4_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS4_GL_MTU.mrk.json",
+    "sha256": "012e99817092b977c33bc5b9815e1c0b197c6c76aff493ad720492d431d8994c"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS5_Stand.c3d",
+    "copy": "inputs/nordez/S14_GAS5_Stand.c3d",
+    "sha256": "66c774d2955a44895c28494f0e83933c8287d4df9c0de4b4b3f96f18b41ea517"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS5_GM_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS5_GM_MTU.mrk.json",
+    "sha256": "35a0e87e350b69cb12a03b88dcb61c655b2788fe07f3fa698314b4cc31a8f694"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/ultrasound_validation/nordez_mtu/S14_GAS5_GL_MTU.mrk.json",
+    "copy": "inputs/nordez/S14_GAS5_GL_MTU.mrk.json",
+    "sha256": "3c9648271c7ead0ceb97d391c69afed3854903bdaea11c509941163bdc23bc5c"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/austra/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_austra_ng.mot",
+    "sha256": "9f2e2be54979d0e8af96474549a8ef89599d039a8a534ddea90136ec3f64cb2a",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/austra_ng_ng_v0_marker_ik_200.59_202.09.mot",
+    "sha256": "7aa6158612a02c3c5a65023273020273bd1d38df286b39bae32c58ffe0b26ea7",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/austra_ng_ng_v1_marker_ik_270.55_272.05.mot",
+    "sha256": "cb437085c700dcd27bf6871cdd7b608310987441d68d01eaa25a758f5c745c02",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/austra_ng_ng_v2_marker_ik_340.01_341.51.mot",
+    "sha256": "4946e770f388f9683644047468afb59f3f67849312b531752a6b2cea556feadc",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/darryl/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_darryl_ng.mot",
+    "sha256": "0775f49758c5d056b55d31b4bcd11afb16c279e2084328d5b6826a9f640d2d18",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/darryl_ng_ng_v0_marker_ik_6.33_7.83.mot",
+    "sha256": "801a82fd5fe27e2fee9fc39b6583fb219489341b0992a2a6c0773307d4034318",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/darryl_ng_ng_v1_marker_ik_38.68_40.18.mot",
+    "sha256": "c1da8e202f870579bb89bf611f261ee267caf4f0d92b7a84f306a288b0ec5759",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/darryl_ng_ng_v2_marker_ik_69.27_70.77.mot",
+    "sha256": "f2c7654c51e89ab9c9f334f71c3e56ee721114a0ffa9fe515fd8232c29f942c9",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/elodie/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_elodie_ng.mot",
+    "sha256": "5f7520668755a577f511e775363b9c8c49a10ffa8446b9ed400d520478684482",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/elodie_ng_ng_v0_marker_ik_6.32_7.82.mot",
+    "sha256": "2f5d2b040fe20cdcec625cbdbd0b98cb704fa5bd9d68c8af010482985416fc32",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/elodie_ng_ng_v1_marker_ik_40.05_41.55.mot",
+    "sha256": "2dff17da14984132dcc099b8b4bd48b6734c8938a32ef685b054b23abc6a5267",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/elodie_ng_ng_v2_marker_ik_70.66_72.16.mot",
+    "sha256": "875206a007f674f4a22d38d5c1b79bf7f2a481a9ff68db2870d80d4f01f71687",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/erna/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_erna_ng.mot",
+    "sha256": "3a141f46ad7f2be216d943ae15c457ef96136de2cc84734c16bda0dc3bdd9dd2",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/erna_ng_ng_v0_marker_ik_11.42_12.92.mot",
+    "sha256": "2d423fb0481daa84f4e5aee331164393bafc73e73d6c6fc021793a0d681c722f",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/erna_ng_ng_v1_marker_ik_28.31_29.81.mot",
+    "sha256": "a63295ad68f2dab28cd6d037dbaff8e8d575a0828f3112d6a5c45a961e628942",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/erna_ng_ng_v2_marker_ik_42.72_44.22.mot",
+    "sha256": "b8fedf5d4e608fe0d7a549aed427a22b2a421775336eda66929ced1588b008f0",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/etsuko/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_etsuko_ng.mot",
+    "sha256": "88073caf18a8550d8916387fdcf1e7f24fe3181a3932822b5fc6a79d67c834ab",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/etsuko_ng_ng_v0_marker_ik_4.79_6.29.mot",
+    "sha256": "3ef1bab76c5b6e6a4886a384b1e92b485d9acce0fc09b53672eef93b7a774b4c",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/etsuko_ng_ng_v1_marker_ik_37.81_39.31.mot",
+    "sha256": "b6f0c1d602b0846beb313f665795dbf6585a30bcca30548db84e45ad526d497a",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/etsuko_ng_ng_v2_marker_ik_69.97_71.47.mot",
+    "sha256": "a46d9cf1e4119fd064cfb51352b69614afc85fa0ebe2e4958b066f7a31026f0e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/gregers/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_gregers_ng.mot",
+    "sha256": "5080bed2458e81820b337aab8548ae96b03ed088fd57ffe2ccb96d372f21679b",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/gregers_ng_ng_v0_marker_ik_5.58_7.08.mot",
+    "sha256": "4c8efd1f69ed5f2caa7676802452bafdff98fd017a15ec77872a0b74e5f2ad92",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/gregers_ng_ng_v1_marker_ik_81.50_83.00.mot",
+    "sha256": "f193f562e71c1430aa068fa2253a125fbdda4080c0bb89c00038a57a1872bf06",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/gregers_ng_ng_v2_marker_ik_101.54_103.04.mot",
+    "sha256": "5578e3cea01a9413a3c62dff785fbd1a3b60af1287519fc1a2eb4e394a3d8165",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/hamit/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_hamit_ng.mot",
+    "sha256": "b5473d0f68b942251e00baff55b6942b5d7b8fc789f1adefda8dce223f15aff1",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/hamit_ng_ng_v0_marker_ik_13.28_14.78.mot",
+    "sha256": "f2f4f5bcb9659505d3ad40e52cf7b586b8db63b12bf80f02250074763a97033e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/hamit_ng_ng_v1_marker_ik_45.56_47.06.mot",
+    "sha256": "47874dcc0f3bd4d27265189cee239adb800d078d44be154ee0ded42ca6c7f423",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/hamit_ng_ng_v2_marker_ik_75.55_77.05.mot",
+    "sha256": "b9286e900191b599c04121f323b50cde3e6e5513633bad024578fd605422d86e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/julia/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_julia_ng.mot",
+    "sha256": "79ca4aab4b7852fde185e19606a0332db85a8c82f42a70a18dfad41f15c015fe",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/julia_ng_ng_v0_marker_ik_7.43_8.93.mot",
+    "sha256": "bd64df7249ae3b0c45e058e93aba1eb83b1d2f3b9545b887f28b25b1284509b8",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/julia_ng_ng_v1_marker_ik_37.49_38.99.mot",
+    "sha256": "5c89d03fe472f54a8f5a0541a033cdeedaa8ebd24ef8063b0aabb3cb188010c2",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/julia_ng_ng_v2_marker_ik_67.63_69.13.mot",
+    "sha256": "92df5e187b68aa2343cd1243a9fa91b0a63b2fdc257caa732e1dcf941b7afa14",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/jung-hee/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_jung-hee_ng.mot",
+    "sha256": "99c6dc4132a50e54413cab988a9382474a9745de4980720630598780f8dbbfcb",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/jung-hee_ng_ng_v0_marker_ik_5.71_7.21.mot",
+    "sha256": "2fb06b242107fc2e803a6fd28af72840e3cde281be85fc7687783ea4bb47904f",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/jung-hee_ng_ng_v1_marker_ik_40.08_41.58.mot",
+    "sha256": "ad5c05d254f4cf853e89a2226eb00492d98649bdeab68a312951d08400991e8b",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/jung-hee_ng_ng_v2_marker_ik_69.70_71.20.mot",
+    "sha256": "04098b47b75839c719a6917abc61743b8459a2ac58a0dd567e2bc20cf88c9540",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/katee/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_katee_ng.mot",
+    "sha256": "887eaee1d03c2fe5614891662363af4b2a1ee1851b0f35408e02d39be5bbab29",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/katee_ng_ng_v0_marker_ik_5.43_6.93.mot",
+    "sha256": "7fbc34cff4103628120c99311a8d0bf1277189eb9a0aa8883f0bb2710e84c34e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/katee_ng_ng_v1_marker_ik_36.57_38.07.mot",
+    "sha256": "ae497a8bf53d8dfe378576fa4bb7402f7cdcb7229bf339ecf6788f180c6a8347",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/katee_ng_ng_v2_marker_ik_68.29_69.79.mot",
+    "sha256": "c425e8c5e5d7148691a3484b811f745a87da400fc8596ae738d9cb628a2b061e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/latifah/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_latifah_ng.mot",
+    "sha256": "018dd96132d50ac427f3313988732067961b032272b5c3b5ff01955b1e13114f",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/latifah_ng_ng_v0_marker_ik_9.42_10.92.mot",
+    "sha256": "3e8b28ea11cf3d947bcd7a99b054255f088f925ad36cd84b1444cd9c4dd565e9",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/latifah_ng_ng_v1_marker_ik_84.35_85.85.mot",
+    "sha256": "e1a279e871f03727571a31f93a6a1b0cb98c049015df4034722b872fd54139e9",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/latifah_ng_ng_v2_marker_ik_148.16_149.66.mot",
+    "sha256": "21c25121dab86a1e2f72214621c1df589af3851ec4998b1b25f01ef63006716a",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/laurel/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_laurel_ng.mot",
+    "sha256": "c68ceb1210f72ad2c0c3665f9f36ae301a8d0d1a7e3c8cdba2d141b386f59516",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/laurel_ng_ng_v0_marker_ik_3.89_5.39.mot",
+    "sha256": "205429cc3d723db75fd0394a67473133503f887c84caa68888034e493ee1b27b",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/laurel_ng_ng_v1_marker_ik_31.84_33.34.mot",
+    "sha256": "8b6064abbf29a1acc59d0e260cf1b252fa2c49e2cd368ef595eda9a94941676d",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/laurel_ng_ng_v2_marker_ik_62.10_63.60.mot",
+    "sha256": "25392ab01969142715c34f5d1a29168de76701d2b4af5514f2e4f393cf98a62e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/marquise/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_marquise_ng.mot",
+    "sha256": "253c8798cb0488b063555f76179b1a3bc6eab94b70cb9f5b627276c9ef605788",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/marquise_ng_ng_v0_marker_ik_7.24_8.74.mot",
+    "sha256": "4c63fb5a92df8f297d2fb58061deb7fe1abe085cdc329ec8150ceff6845da2fa",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/marquise_ng_ng_v1_marker_ik_37.38_38.88.mot",
+    "sha256": "40da6460bbdba02cf5817a770c791996e67e7b19e07d09ac2489ac5c4e7110e9",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/marquise_ng_ng_v2_marker_ik_72.41_73.91.mot",
+    "sha256": "75944429be84e2a0900678530708b4fcce502ee80a851393c25e91cf78519c2e",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/neves/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_neves_ng.mot",
+    "sha256": "3b116337765858083c910ea454af985f368f362a22e262bfac6e229fa70bc9c0",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/neves_ng_ng_v0_marker_ik_32.37_33.87.mot",
+    "sha256": "2a617cf1956107e50e69d5a0f4b1a546b527a4e83f7c8abc91f5b37ab75b5710",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/neves_ng_ng_v1_marker_ik_91.24_92.74.mot",
+    "sha256": "9c8c327271754744897af8a7b56536d69d6b73b2cbfef7f6498cb46bcc944dc6",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/neves_ng_ng_v2_marker_ik_160.53_162.03.mot",
+    "sha256": "c320304fd774954ae936269cd0473d13fa51849c1e97b449eff2913b289ccfa6",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/rehema/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_rehema_ng.mot",
+    "sha256": "041424ea3da9a598cba8ab169a7e27ffcf21ec6fdcef31d84db1121c817bbc8e",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rehema_ng_ng_v0_marker_ik_6.23_7.73.mot",
+    "sha256": "6d6faf8f18e97795b70b37343d3187127f90fd2775df052d1c3910a7dc80c66d",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rehema_ng_ng_v1_marker_ik_42.45_43.95.mot",
+    "sha256": "69cd1d3158d93f721367e04cac5bdeaad3b32b7c15be407538815a30745972ce",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rehema_ng_ng_v2_marker_ik_74.72_76.22.mot",
+    "sha256": "540ed6c99686f0a896e9232a9427820860a2892dee2202e86b420aaad6ee894b",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/rushda/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_rushda_ng.mot",
+    "sha256": "7b4c88b7d2896c6b601c5ca51a1641bae9365b0020e29043213db51d1e53b872",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rushda_ng_ng_v0_marker_ik_6.98_8.48.mot",
+    "sha256": "d4e452eaca27e10ca595ed43f38a03fba733b657629722c7a1301a381993c73f",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rushda_ng_ng_v1_marker_ik_37.55_39.05.mot",
+    "sha256": "218c5d69764dbe654d6b55dab8defc58beecabee333b2669bc0a38cc29c70dce",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/rushda_ng_ng_v2_marker_ik_68.00_69.50.mot",
+    "sha256": "1f8ee792215b718956b9664de719415e0b494e082d9a011db94da8c80b886093",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/yaxkin/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_yaxkin_ng.mot",
+    "sha256": "b3c2aebc715cb30ff6f8b40928ffa55f85c7410a480205ef8be8cbd53dab011b",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/yaxkin_ng_ng_v0_marker_ik_7.67_9.17.mot",
+    "sha256": "4200d6511fc590da4a00b5db7c3d44b07259cbea607c891da81cd4eff03b1ade",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/yaxkin_ng_ng_v1_marker_ik_56.04_57.54.mot",
+    "sha256": "5ff54f3922fd97154d7f58659740f4af72fa6ce35b5aa75197b2619f201e8a18",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/yaxkin_ng_ng_v2_marker_ik_82.44_83.94.mot",
+    "sha256": "ce485cdd2de828a5fc5f8377d2908f1200e757a9deb0c00a7eb058a5670a8c19",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/project3/Project_3.0/data/ziri/ng/ik_imus/results_imu_ik/ik_segment_registered_imu_data_ziri_ng.mot",
+    "sha256": "329e2d4b8451a9f54f4a643c340b7d15e48e9321119aa30f07f9c6dad270a79f",
+    "use": "GAITEX IMU angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/ziri_ng_ng_v0_marker_ik_6.94_8.44.mot",
+    "sha256": "59b1cd1736825ab66e06956d7e72c3674579d1ba1593f8b4c35308c68e6ed0ca",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/ziri_ng_ng_v1_marker_ik_45.30_46.80.mot",
+    "sha256": "d76aaf6e75387abf6cbc887044d84e7b115391eb48b3ad1ead6d69e33000bd74",
+    "use": "GAITEX optical angle extraction"
+  },
+  {
+    "source": "/home/ilab/venv/OpenSim_Based_Estimation_of_Muscle_Tendon_Length_Trajectories_from_Commercial_IMU_Derived_Gait_Kinematics-2/gaitex_validation/marker_ik/ziri_ng_ng_v2_marker_ik_74.26_75.76.mot",
+    "sha256": "5576af47d0ade059568da51b4c9cff65d584521c7dacfc313d3bce9861344db3",
+    "use": "GAITEX optical angle extraction"
+  }
+]
